@@ -1,1 +1,1 @@
-Check out the [Table of Contents](https://github.com/Baezor1/Shop/wiki/Shop-Creation)!
+Check out the [Table of Contents](https://github.com/Baezor1/Shop/wiki#table-of-contents)!
